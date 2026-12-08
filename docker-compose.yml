@@ -1,4 +1,3 @@
-version: '3'
 services:
   # php5:
   #     build: ./php5
