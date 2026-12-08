@@ -90,6 +90,10 @@ RUN amazon-linux-extras enable php7.4 && yum clean metadata && yum install -y \
     && echo "alias vim='vi'" >> /root/.bashrc \
     && mkdir -p /var/log/php /var/log/php-fpm
 
+# Match the Nginx worker UID for shared files
+RUN groupadd -g 1000 www-data \
+    && useradd -u 1000 -g www-data -M -s /sbin/nologin www-data
+
 # Copy files
 COPY .vimrc /root/.vimrc
 COPY .vimrc /root/.exrc
