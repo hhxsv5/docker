@@ -1,4 +1,4 @@
-FROM nginx:1.17.2
+FROM nginx:1.31.10
 
 RUN apt-get update && apt-get install -y vim lrzsz
 

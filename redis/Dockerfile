@@ -1,4 +1,4 @@
-FROM redis:5.0
+FROM redis:6.2.24
 
 COPY redis.conf /usr/local/etc/redis/redis.conf
 
